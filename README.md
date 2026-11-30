@@ -1,19 +1,28 @@
-# Auxílio aos Problemas da Secretaria
+<div align="center">
 
-**CENTRO PAULA SOUZA**
-**FACULDADE DE TECNOLOGIA DE JAHU**
-**CURSO DE TECNOLOGIA EM DESENVOLVIMENTO DE SOFTWARE MULTIPLATAFORMA**
+<b>CENTRO PAULA SOUZA</b><br>
+<b>FACULDADE DE TECNOLOGIA DE JAHU</b><br>
+<b>CURSO DE TECNOLOGIA EM DESENVOLVIMENTO DE SOFTWARE MULTIPLATAFORMA</b>
 
-**DOCUMENTO DA APLICAÇÃO WEB**
+<br><br><br>
 
-**Integrantes:**
+<b>DOCUMENTO DA APLICAÇÃO WEB</b>
 
-- Daniel Augusto Melo
-- Daniel Borges De Oliveira
-- Michel Moraes Luz da Silva
-- Tiago Miranda dos Santos
+<br><br><br>
 
-**Jahu, SP — 1º semestre/2026**
+<b><u>Auxílio aos Problemas da Secretaria</u></b>
+
+Daniel Augusto Melo<br>
+Daniel Borges De Oliveira<br>
+Michel Moraes Luz da Silva<br>
+Tiago Miranda dos Santos
+
+<br><br><br>
+
+<b>Jahu, SP</b><br>
+<b>1º semestre/2026</b>
+
+</div>
 
 ---
 
@@ -98,7 +107,7 @@ Os requisitos não funcionais focam na qualidade do nosso sistema, ou seja, o de
 - **RNF 9 - Conformidade com a LGPD:** O tratamento do CPF e dos dados de ocorrências dos alunos deve seguir rigorosamente os padrões legais da Lei Geral de Proteção de Dados (Lei nº 13.709).
 - **RNF 10 - Identidade Visual:** O sistema deve seguir o padrão visual e de cores.
 
-![Identidade visual e padronização de cores](imagens/identidade-visual.png)
+<p align="center"><img src="imagens/identidade-visual.png" alt="Identidade visual e padronização de cores" width="80%"></p>
 
 #### 4.2.6 Requisitos de Interoperabilidade
 
@@ -109,7 +118,7 @@ Os requisitos não funcionais focam na qualidade do nosso sistema, ou seja, o de
 
 Para nossa regra de negócios utilizamos o **Business Model Canvas**, que é uma ferramenta de gestão estratégica que permite esboçar e estruturar o modelo de funcionamento de um projeto através de 9 blocos fundamentais. No contexto deste projeto, estabelece as diretrizes operacionais para transformar a gestão manual da secretaria em um fluxo digital.
 
-![Business Model Canvas](imagens/business-model-canvas.png)
+<p align="center"><img src="imagens/business-model-canvas.png" alt="Business Model Canvas" width="80%"></p>
 
 Para melhor entendimento dos blocos da imagem, está um resumo de como cada um desses 9 blocos se encaixa no nosso sistema da secretaria:
 
@@ -210,7 +219,7 @@ O planejamento estrutural das telas prioriza a simplicidade e a organização em
 - No **Painel Administrativo da Secretaria**, as informações são organizadas em colunas kanban/status e barras de busca por RA ou nome.
 - Na seção de **Suporte e FAQs**, o design utiliza listas expansíveis (accordion) e caixas informativas destacadas para orientar o aluno sobre o direcionamento correto de documentos ao SIGA.
 
-![Painel com status das solicitações](imagens/wireframe-status.png)
+<p align="center"><img src="imagens/wireframe-status.png" alt="Painel com status das solicitações" width="80%"></p>
 
 ### Modelo de Navegação
 
@@ -226,11 +235,11 @@ Para o nosso protótipo utilizamos o Figma, uma ferramenta de design que nos per
 
 **Tela Home page do protótipo:**
 
-![Home page do protótipo](imagens/home-prototipo.png)
+<p align="center"><img src="imagens/home-prototipo.png" alt="Home page do protótipo" width="80%"></p>
 
 **Tela Home page do projeto:**
 
-![Home page do projeto](imagens/home-projeto.png)
+<p align="center"><img src="imagens/home-projeto.png" alt="Home page do projeto" width="80%"></p>
 
 ## 10. Considerações Finais
 
